@@ -1,5 +1,5 @@
 agentName: myexampleagent
-image: localhost:5001/myexampleagent:latest
+image: nicholasbucher/myexampleagentamd64:latest
 language: python
 framework: adk
 modelProvider: gemini
